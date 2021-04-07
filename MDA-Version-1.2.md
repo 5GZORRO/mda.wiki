@@ -12,6 +12,8 @@ Prometheus revealed not to be a worthwhile tool for MDA, due to the config files
 
 3. Major revisions on the **PostgreSQL database** that this component handles. More specifically in the attributes of the tables (config and metric) and in the operations that it supports
 
+4. Update the data that is send to the **Kafka Topic**
+
 
 
 ## MDA Flow
