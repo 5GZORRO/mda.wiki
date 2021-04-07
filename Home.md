@@ -3,4 +3,4 @@ Welcome to the 5GZORRO's Monitoring Data Aggregator **wiki**! On this page, you 
 * [MDA v1.1](https://github.com/5GZORRO/mda/wiki/MDA-Version-1.1)
 * [MDA v1.2](https://github.com/5GZORRO/mda/wiki/MDA-Version-1.2)
   * [Monitoring Spec](https://github.com/5GZORRO/mda/wiki/Monitoring-Spec-Example)
-  * [Data to the Kafka Topic](https://github.com/5GZORRO/mda/wiki/Data-Send-to-the-Kafka-Topic)
+  * [Data Injected to the Kafka Topic](https://github.com/5GZORRO/mda/wiki/Data-Send-to-the-Kafka-Topic)
