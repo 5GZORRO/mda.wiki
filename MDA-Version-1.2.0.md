@@ -1,1 +1,5 @@
-TBW
+## Updates
+
+## Functionalities
+
+### Architecture
