@@ -1,6 +1,7 @@
 The following model exemplifies a configuration intended to be created by Vertical Slicer and posted to an endpoint from MDA:
 
-`{
+```
+{
     "businessID": "business",
     "topic": "topic_test",
     "networkID": 4665483,
@@ -25,4 +26,5 @@ The following model exemplifies a configuration intended to be created by Vertic
             "next_run_at": null
         }
     ]
-}`
+}
+```
