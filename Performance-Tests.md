@@ -14,8 +14,12 @@
 |  | B3 | 1000 | 100 | 10 | 662 | 13244 | 12831 | 497171 | 16047 | 4.8 |  99.3 |
 |  | B3-1 | 1000 | 100 | 100 | 948 | NA | NA | NA | NA | 4.21 |  98.4 |
 
+Regarding these charts, unmistakably exists a correlation between the number of monitoring specs, metrics, and threads. Especially when the number of active threads raises. Furthermore, the connection time drastically decreases when the last event is accomplished. 
+
 ![](https://user-images.githubusercontent.com/32877599/114567129-d8a39e00-9c6a-11eb-8e5b-742b9cdb844a.png?_sm_au_=iVVv473ZrWWRFjVj07sLNK7tvGQv3)
 
 ![](https://user-images.githubusercontent.com/32877599/114567132-d9d4cb00-9c6a-11eb-8054-fdc1a65bfb65.png?_sm_au_=iVVv473ZrWWRFjVj07sLNK7tvGQv3)
+
+It is worth mentioning that MDA reached a queue limit with scenario B3-1 failing to perform at least 60% of the configurable monitoring specs. 
 
 ![](https://user-images.githubusercontent.com/32877599/114567134-da6d6180-9c6a-11eb-9a39-4a5143176d95.png?_sm_au_=iVVv473ZrWWRFjVj07sLNK7tvGQv3) 
