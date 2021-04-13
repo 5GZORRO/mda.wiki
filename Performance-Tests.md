@@ -23,3 +23,5 @@ Regarding these charts, unmistakably exists a correlation between the number of 
 It is worth mentioning that MDA reached a queue limit with scenario B3-1 failing to perform at least 60% of the configurable monitoring specs. 
 
 ![](https://user-images.githubusercontent.com/32877599/114567134-da6d6180-9c6a-11eb-9a39-4a5143176d95.png?_sm_au_=iVVv473ZrWWRFjVj07sLNK7tvGQv3) 
+
+OBS: We make available on this repository a JMeter file if you desire to run these tests  
