@@ -26,3 +26,26 @@ The following model exemplifies a configuration intended to be created by Vertic
     ]
 }
 ```
+
+
+## Resource Monitoring information
+
+**Parameter**|**Type**|**Description**
+:----|:----|:----
+resourceId | String | Unique ID of resource for which we are collecting monitoring data.
+referenceId | String | Unique ID of entity (e.g., SLA) for whom we are collecting monitoring data.
+metricName | String | Name of metric being monitored.
+metricValue | String | Value of metric being monitored.
+timeStamp | DateTime | The time at which the metric was measured.
+
+The resourceID represents the resource for which we are collecting monitoring data. If the resource used to be part of one SLA and is now part of another SLA, it may make sense to use a distinct resourceID for the different epochs, so that data from one epoch is not used to influence decisions in another epoch.
+The referenceID might be the SLA identifier to which this resource is dedicated and is used to look up all relevant monitoring data for that reference.
+The monitoring data provided to postMonitoringData() should be a list of such structures, with one entry per metric being recorded.
+
+## Lookup Monitoring Data Structure
+
+**Parameter**|**Type**|**Description**
+:----|:----|:----
+resourceId | String | Unique ID of resource for which we are collecting monitoring data.
+metricName | String | Name of metric being monitored.
+metricValue | String | Value of metric being monitored.
