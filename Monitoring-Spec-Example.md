@@ -15,13 +15,22 @@ The following model exemplifies a configuration intended to be created by Vertic
             "metricName": "cpu_utilization",
             "metricType": "float",
             "aggregationMethod": null,
-            "step": "30s"
+            "step": "30s",
+            "step_aggregation": null
         },
         {
             "metricName": "disk_usage",
             "metricType": "float",
             "aggregationMethod": null,
-            "step": "2m"
+            "step": "2m",
+            "step_aggregation": null
+        },
+        {
+            "metricName": "disk_usage",
+            "metricType": "float",
+            "aggregationMethod": "sum",
+            "step": "2m",
+            "step_aggregation": "5m"
         }
     ]
 }
