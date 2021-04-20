@@ -26,7 +26,7 @@ The following model exemplifies a configuration intended to be created by Vertic
             "step_aggregation": null
         },
         {
-            "metricName": "disk_usage",
+            "metricName": "ram_utilization",
             "metricType": "float",
             "aggregationMethod": "sum",
             "step": "2m",
