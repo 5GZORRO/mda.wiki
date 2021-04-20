@@ -16,10 +16,10 @@
 
 Regarding these charts, unmistakably exists a correlation between the number of monitoring specs, metrics, and threads. Especially when the number of active threads raises. Furthermore, the connection time drastically decreases when the last event is accomplished. 
 
-![](https://user-images.githubusercontent.com/32877599/114567129-d8a39e00-9c6a-11eb-8e5b-742b9cdb844a.png?_sm_au_=iVVv473ZrWWRFjVj07sLNK7tvGQv3)
+![](https://user-images.githubusercontent.com/32877599/115431828-a6abb200-a1fd-11eb-89ae-f9dafa292b63.png?_sm_au_=iVV3JV1DqtMnFT0j07sLNK7tvGQv3)
 
-![](https://user-images.githubusercontent.com/32877599/114567132-d9d4cb00-9c6a-11eb-8054-fdc1a65bfb65.png?_sm_au_=iVVv473ZrWWRFjVj07sLNK7tvGQv3)
+![](https://user-images.githubusercontent.com/32877599/115431833-a7dcdf00-a1fd-11eb-8347-0cd15547b69a.png?_sm_au_=iVV3JV1DqtMnFT0j07sLNK7tvGQv3)
 
-![](https://user-images.githubusercontent.com/32877599/114567134-da6d6180-9c6a-11eb-9a39-4a5143176d95.png?_sm_au_=iVVv473ZrWWRFjVj07sLNK7tvGQv3) 
+![](https://user-images.githubusercontent.com/32877599/115431836-a8757580-a1fd-11eb-800d-f83b25b4b913.png?_sm_au_=iVV3JV1DqtMnFT0j07sLNK7tvGQv3) 
 
 OBS: We make available on this repository a JMeter file if you desire to run these tests. Also, these performance tests will be revised when the new MDA version, with the aggregation operations, will be uploaded.
