@@ -12,7 +12,7 @@
 |  | B1-2 | 10 | 500 | 100 | 0 | 65244 | 59632 | 74101 | 1490 | 3.85 |  97.89 |
 |  | B2 | 100 | 100 | 10 | 0 | 13244 | 12831 | 70208 | 15284 | 3.33 |  98.2 |
 |  | B3 | 1000 | 100 | 10 | 662 | 13244 | 12831 | 497171 | 16047 | 4.8 |  99.3 |
-|  | B3-1 | 1000 | 100 | 100 | 948 | NA | NA | NA | NA | 4.21 |  98.4 |
+|  | B3-1 | 1000 | 100 | 100 | 596 | 18044 | 12831 | 187937 | 7092 | 6.16 |  97.4 |
 
 Regarding these charts, unmistakably exists a correlation between the number of monitoring specs, metrics, and threads. Especially when the number of active threads raises. Furthermore, the connection time drastically decreases when the last event is accomplished. 
 
@@ -20,8 +20,6 @@ Regarding these charts, unmistakably exists a correlation between the number of 
 
 ![](https://user-images.githubusercontent.com/32877599/114567132-d9d4cb00-9c6a-11eb-8054-fdc1a65bfb65.png?_sm_au_=iVVv473ZrWWRFjVj07sLNK7tvGQv3)
 
-It is worth mentioning that MDA reached a queue limit with scenario B3-1 failing to perform at least 60% of the configurable monitoring specs. 
-
 ![](https://user-images.githubusercontent.com/32877599/114567134-da6d6180-9c6a-11eb-9a39-4a5143176d95.png?_sm_au_=iVVv473ZrWWRFjVj07sLNK7tvGQv3) 
 
-OBS: We make available on this repository a JMeter file if you desire to run these tests  
+OBS: We make available on this repository a JMeter file if you desire to run these tests. Also, these performance tests will be revised when the new MDA version, with the aggregation operations, will be uploaded.
