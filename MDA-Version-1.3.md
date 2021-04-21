@@ -17,4 +17,4 @@ The previous version (1.2) disabled the following functionality: monitor a metri
     ]
 ```
 
-Concerning these fields, the **"aggregationMethod"** needs to include a valid operation. For now, we make available the methods: _sum_, _average_, _count_, _max_, _min_, and _stddev_. For each metric, there is a **1.** step that defines the interval that it is fetched values from a resource; **2.** aggregation step that sets the timeline where the values are aggregable and pushed to the Data Lake.  
+Concerning these fields, the `"aggregationMethod"` needs to include a valid operation. For now, we make available the methods: _sum_, _average_, _count_, _max_, _min_, and _stddev_. For each metric, there is a **1.** step that defines the interval that it is fetched values from a resource; **2.** aggregation step that sets the timeline where the values are aggregable and pushed to the Data Lake.  
