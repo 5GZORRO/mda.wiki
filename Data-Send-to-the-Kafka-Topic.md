@@ -12,6 +12,7 @@ data = {
     "monitoringData" : {
         "metricName" : "cpu_utilization",
         "metricValue" : "0.453",
+        "aggregationMethod": "sum" (if the case),
         "resourceID" : "resource1",
         "referenceID" : "reference1",
         "timestamp": "2021-05-28T16:25:00"
