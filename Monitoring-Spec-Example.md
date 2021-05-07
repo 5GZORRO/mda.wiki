@@ -49,7 +49,7 @@ The following model exemplifies a configuration intended to be created by Vertic
 :----|:----|:----
 business_id | String |  Unique Business Flow UID which represents the transaction in hand.
 topic | String | Kafka topic name where to report and push the encrypted hashed data.
-monitoring_endpoint | String | URL for whom we are fetching the metric values.
+monitoring_endpoint | String | (per resource) URL for whom we are fetching the metric values.
 resource_id | String | Unique ID of resource for which we are collecting monitoring data.
 network_slice_id | String | ID of the network slice.
 parent_id | String | ID of the parent entity (e.g., NS ID of the VNF, Slice ID of the NS).
