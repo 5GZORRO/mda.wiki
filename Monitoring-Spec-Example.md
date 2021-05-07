@@ -4,10 +4,16 @@ The following model exemplifies a configuration intended to be created by Vertic
 {
     "businessID": "business",
     "topic": "topic_test",
-    "networkID": 4665483,
+    "monitoringEndpoint": "url_to_fetch",
     "tenantID": "tenant",
+    "contextIDs": [
+        {
+            "resourceID": "resource",
+            "networkSliceID: "slice",
+            "parentID": "parent_resource_ID"
+        }
+    ]
     "referenceID": "reference",
-    "resourceID": "resource",
     "timestampStart": "2021-04-06T17:36:00",
     "timestampEnd": "2021-05-28T16:27:00",
     "metrics": [
