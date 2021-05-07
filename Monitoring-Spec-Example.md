@@ -2,39 +2,39 @@ The following model exemplifies a configuration intended to be created by Vertic
 
 ```
 {
-    "businessID": "business",
+    "business_id": "business_id",
     "topic": "topic_test",
-    "monitoringEndpoint": "url_to_fetch",
-    "tenantID": "tenant",
-    "contextIDs": [
+    "monitoring_endpoint": "url_to_fetch",
+    "tenant_id": "tenant_id",
+    "context_ids": [
         {
-            "resourceID": "resource",
-            "networkSliceID: "slice",
-            "parentID": "parent_resource_ID"
+            "resource_id": "resource_id",
+            "network_slice_id: "slice_id",
+            "parent_id": "parent_resource_id"
         }
     ]
-    "referenceID": "reference",
-    "timestampStart": "2021-04-06T17:36:00",
-    "timestampEnd": "2021-05-28T16:27:00",
+    "reference_id": "reference_id",
+    "timestamp_start": "2021-04-06T17:36:00",
+    "timestamp_end": "2021-05-28T16:27:00",
     "metrics": [
         {
-            "metricName": "cpu_utilization",
-            "metricType": "float",
-            "aggregationMethod": null,
+            "metric_name": "cpu_utilization",
+            "metric_type": "float",
+            "aggregation_method": null,
             "step": "30s",
             "step_aggregation": null
         },
         {
-            "metricName": "disk_usage",
-            "metricType": "float",
-            "aggregationMethod": null,
+            "metric_name": "disk_usage",
+            "metric_type": "float",
+            "aggregation_method": null,
             "step": "2m",
             "step_aggregation": null
         },
         {
-            "metricName": "ram_utilization",
-            "metricType": "float",
-            "aggregationMethod": "sum",
+            "metric_name": "ram_utilization",
+            "metric_type": "float",
+            "aggregation_method": "sum",
             "step": "2m",
             "step_aggregation": "5m"
         }
