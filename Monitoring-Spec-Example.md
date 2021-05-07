@@ -5,7 +5,7 @@ The following model exemplifies a configuration intended to be created by Vertic
     "business_id": "business_id",
     "topic": "topic_test",
     "monitoring_endpoint": "url_to_fetch",
-    "tenant_id": "tenant_id",
+    "tenant_id": "operator_id",
     "context_ids": [
         {
             "resource_id": "resource_id",
@@ -47,11 +47,16 @@ The following model exemplifies a configuration intended to be created by Vertic
 
 **Parameter**|**Type**|**Description**
 :----|:----|:----
-resourceId | String | Unique ID of resource for which we are collecting monitoring data.
-referenceId | String | Unique ID of entity (e.g., SLA) for whom we are collecting monitoring data.
-metricName | String | Name of metric being monitored.
-metricValue | String | Value of metric being monitored.
-timeStamp | DateTime | The time at which the metric was measured.
+business_id | String |
+topic | String |
+monitoring_endpoint | String |
+resource_id | String | Unique ID of resource for which we are collecting monitoring data.
+network_slice_id | String |
+parent_id | String |
+reference_id | String | Unique ID of entity (e.g., SLA) for whom we are collecting monitoring data.
+metric_name | String | Name of metric being monitored.
+metric_value | String | Value of metric being monitored.
+timestamp | Datetime | The time at which the metric was measured.
 
 The resourceID represents the resource for which we are collecting monitoring data. If the resource used to be part of one SLA and is now part of another SLA, it may make sense to use a distinct resourceID for the different epochs, so that data from one epoch is not used to influence decisions in another epoch.
 The referenceID might be the SLA identifier to which this resource is dedicated and is used to look up all relevant monitoring data for that reference.
