@@ -1,4 +1,4 @@
-Introduction: TBW
+The last version (1.3.3) was experiencing major delays when handling a large number of metrics to monitor with a meager step for collecting values. That is the primary improvement yield on the new version of this component (1.4.1) and as thou can see below, the results were substantial, decreasing the delays.
 
 ***
 
