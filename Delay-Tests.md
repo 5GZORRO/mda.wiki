@@ -1,24 +1,22 @@
 Introduction: TBW
 
-| Scenario | Version | # Monitoring Specs | # Metrics | # Threads | # Step | Delay(min)
-| --- | --: | --: | --: | --: | --: | --: |
-| W.A. | v1.3.3 | 1 | 100 | 5 | 30s | 16.92 | 
-| W.A. | v1.3.3 | 1 | 100 | 5 | 1m | 13.04 | 
-| W.A. | v1.3.3 | 1 | 100 | 5 | 2m | 8.38 | 
-| W.A. | v1.3.3 | 1 | 100 | 5 | 5m | 7.09 | 
-| W.A. | v1.3.3 | 1 | 100 | 10 | 30s | 15.48 | 
-| W.A. | v1.3.3 | 1 | 100 | 10 | 1m | 11.09 | 
-| W.A. | v1.3.3 | 1 | 100 | 10 | 2m | 4.66 |
-| W.A. | v1.3.3 | 1 | 100 | 10 | 5m | 0 |
-| W.A. | v1.3.3 | 1 | 100 | 20 | 30s | 14.78 | 
-| W.A. | v1.3.3 | 1 | 100 | 20 | 1m | 9.47 | 
-| W.A. | v1.3.3 | 1 | 100 | 20 | 2m | 1.94 |
-| W.A. | v1.3.3 | 1 | 100 | 20 | 5m | 0 |
-| W.A. | v1.3.3 | 1 | 100 | 35 | 30s | 14.15 | 
-| W.A. | v1.3.3 | 1 | 100 | 35 | 1m | 8.20 | 
-| W.A. | v1.3.3 | 1 | 100 | 35 | 2m | 0.1785 |
-| W.A. | v1.3.3 | 1 | 100 | 35 | 5m | 0 |
-| W.A. | v1.3.3 | 1 | 100 | 50 | 30s | 14.01| 
-| W.A. | v1.3.3 | 1 | 100 | 50 | 1m | 8.04 | 
-| W.A. | v1.3.3 | 1 | 100 | 50 | 2m | 0 |
-| W.A. | v1.3.3 | 1 | 100 | 50 | 5m | 0 |
+***
+
+Figure 1: Delay (min) for scenario without aggregations and 100 metrics **(Version 1.3.3)** 
+
+Figure 2: Delay (min) for scenario without aggregations and 500 metrics **(Version 1.3.3)**
+
+
+***
+
+Figure 3: Delay (min) for scenario without aggregations and 100 metrics **(Version 1.4.1)**
+
+Figure 4: Delay (min) for scenario without aggregations and 500 metrics **(Version 1.4.1)**
+
+Figure 5: Delay (min) for scenario without aggregations and 1000 metrics **(Version 1.4.1)**
+
+Figure 6: Delay (min) for scenario with aggregations and 1000 metrics **(Version 1.4.1)**
+
+Figure 7: Delay (min) for scenario without aggregations, 10 monitoring specs with 100 metrics each **(Version 1.4.1)**
+
+Figure 8: Delay (min) for scenario without aggregations, 100 monitoring specs with 100 metrics each **(Version 1.4.1)**
