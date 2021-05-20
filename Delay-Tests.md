@@ -25,7 +25,7 @@ Figure 4: Delay (min) for scenario without aggregations and 500 metrics **(Versi
 
 Figure 5: Delay (min) for scenario without aggregations and 1000 metrics **(Version 1.4.2)**
 
-![](https://user-images.githubusercontent.com/32877599/118159048-78904b00-b414-11eb-9ed2-780b541a4436.png)
+![](https://user-images.githubusercontent.com/32877599/119020877-a9352f00-b996-11eb-92ea-ff8c2d360596.png)
 
 Figure 6: Delay (min) for scenario without aggregations and 2000 metrics **(Version 1.4.2)**
 
