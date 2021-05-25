@@ -31,13 +31,13 @@ Figure 6: Delay (min) for scenario without aggregations and 2000 metrics **(Vers
 
 ![](https://user-images.githubusercontent.com/32877599/119119658-4d64b780-ba23-11eb-868c-8397f92aa546.png)
 
-Figure 7: Delay (min) for scenario with aggregations and 5000 metrics **(Version 1.4.2)**
-
-Figure 8: Delay (min) for scenario with aggregations and 1000 metrics **(Version 1.4.1)**
+Figure 7: Delay (min) for scenario with aggregations and 1000 metrics **(Version 1.4.1)**
 
 ![](https://user-images.githubusercontent.com/32877599/118159056-7a5a0e80-b414-11eb-94db-e7e2c40f5390.png)
 
 Figure 9: Delay (min) for scenario without aggregations, 10 monitoring specs with 100 metrics each **(Version 1.4.1)**
 
 ![](https://user-images.githubusercontent.com/32877599/118159063-7b8b3b80-b414-11eb-9b8d-b4f31b8c023b.png)
+
+Figure 10: Delay (min) for scenario without aggregations, 1000 monitoring specs with 5 metrics each **(Version 1.4.2)**
 
