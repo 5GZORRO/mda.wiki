@@ -41,3 +41,5 @@ Figure 9: Delay (min) for scenario without aggregations, 10 monitoring specs wit
 
 Figure 10: Delay (min) for scenario without aggregations, 1000 monitoring specs with 5 metrics each **(Version 1.4.2)**
 
+![](https://user-images.githubusercontent.com/32877599/119472655-523aab80-bd42-11eb-80c8-107466cf7726.png)
+
