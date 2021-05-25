@@ -1,4 +1,4 @@
-The last version (1.3.3) was experiencing major delays when handling a large number of metrics to monitor with a meager step for collecting values. That is the primary improvement yield on the new version of this component (1.4.1) and as thou can see below, the results were substantial, decreasing the delays.
+The last version (1.3.3) was experiencing major delays when handling a large number of metrics to monitor with a meager step for collecting values. That is the primary improvement yield on the new version of this component (1.4) and as thou can see below, the results were substantial, decreasing the delays.
 
 Environment machine specifications: 4 CPU, 8GB RAM, 60GB DISK. 
 Quick note: it is important to mention that depending on the machine that is running MDA, the performance might, or might not, decrease/increase specially when dealing with delays. Also, with, simultaneously, a large number of monitoring specs being posted, there might be some specs failing. But this last use case occurs with exhaustion tests.  
