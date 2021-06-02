@@ -41,7 +41,7 @@ The following model exemplifies a configuration intended to be created by Vertic
     ]
 }
 ```
-Obs: The field `monitoring_endpoint` should include two fields: metric_name and start_time. For example: "http://osm:4500/monitoringData?match=metric_name&start=start_time". This way we optimize this components to receive different urls.
+Obs: The field `monitoring_endpoint` should include two fields: metric_name and start_time. For example: "http://osm:4500/monitoringData?match=metric_name&start=start_time". This way we optimize this component to receive different urls.
 
 ## Resource Monitoring information
 
