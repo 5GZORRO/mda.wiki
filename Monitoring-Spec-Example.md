@@ -5,6 +5,7 @@ The following model exemplifies a configuration intended to be created by Vertic
     "business_id": "business_id",
     "topic": "topic_test",
     "monitoring_endpoint": "url_to_fetch",
+    "data_source_type": "OSM",
     "tenant_id": "operator_id",
     "context_ids": [
         {
