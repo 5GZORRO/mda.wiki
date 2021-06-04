@@ -4,7 +4,7 @@ The following model exemplifies a configuration intended to be created by Vertic
 {
     "business_id": "business_id",
     "topic": "topic_test",
-    "monitoring_endpoint": "url_to_fetch",
+    "monitoring_endpoint": "base_url",
     "data_source_type": "OSM",
     "tenant_id": "operator_id",
     "context_ids": [
@@ -42,8 +42,6 @@ The following model exemplifies a configuration intended to be created by Vertic
     ]
 }
 ```
-Obs: The field `monitoring_endpoint` should include two fields: metric_name and start_time. For example: `"http://osm:4500/monitoringData?match=metric_name&start=start_time"` . This way we optimize this component to receive different urls.
-
 ## Resource Monitoring information
 
 **Parameter**|**Type**|**Description**
