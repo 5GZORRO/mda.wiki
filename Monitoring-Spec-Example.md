@@ -2,7 +2,9 @@ The following model exemplifies a configuration intended to be created by Vertic
 
 ```
 {
-    "business_id": "business_id",
+    "transaction_id": "business_id",
+    "instance_id": "instance id",
+    "product_id": "product id",
     "topic": "topic_test",
     "monitoring_endpoint": "base_url",
     "data_source_type": "OSM",
@@ -46,7 +48,9 @@ The following model exemplifies a configuration intended to be created by Vertic
 
 **Parameter**|**Type**|**Description**
 :----|:----|:----
-business_id | String |  Unique Business Flow UID which represents the transaction in hand.
+transaction_id | String |  Unique Business Flow UID which represents the transaction in hand.
+instance_id | String |  Instance ID.
+product_id | String |  Product ID.
 topic | String | Kafka topic name where to report and push the encrypted hashed data.
 monitoring_endpoint | String | (per resource) URL for whom we are fetching the metric values.
 resource_id | String | Unique ID of resource for which we are collecting monitoring data.
