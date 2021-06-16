@@ -16,7 +16,6 @@ The following model exemplifies a configuration intended to be created by Vertic
             "parent_id": "parent_resource_id"
         }
     ]
-    "reference_id": "reference_id",
     "timestamp_start": "2021-04-06T17:36:00",
     "timestamp_end": "2021-05-28T16:27:00",
     "metrics": [
@@ -56,7 +55,6 @@ monitoring_endpoint | String | (per resource) URL for whom we are fetching the m
 resource_id | String | Unique ID of resource for which we are collecting monitoring data.
 network_slice_id | String | ID of the network slice.
 parent_id | String | ID of the parent entity (e.g., NS ID of the VNF, Slice ID of the NS).
-reference_id | String | Unique ID of entity (e.g., SLA) for whom we are collecting monitoring data.
 metric_name | String | Name of metric being monitored.
 metric_value | String | Value of metric being monitored.
 timestamp | Datetime | The time at which the metric was measured.
