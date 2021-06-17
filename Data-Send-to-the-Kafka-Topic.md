@@ -17,7 +17,7 @@ data = {
         "timestamp": "2021-05-28T16:25:00"
     },
     "operatorID" : "id_example",
-    "transactionID" : "business_id_flow",
+    "transactionID" : "transaction_id_flow",
     "networkID" : "network_slice_id",
     "instanceID": "instance_id",
     "ProductID": product_id
