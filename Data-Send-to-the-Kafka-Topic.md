@@ -20,6 +20,6 @@ data = {
     "transactionID" : "transaction_id_flow",
     "networkID" : "network_slice_id",
     "instanceID": "instance_id",
-    "ProductID": product_id
+    "productID": product_id
 }
 ```
