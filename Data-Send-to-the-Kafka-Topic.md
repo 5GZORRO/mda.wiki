@@ -12,14 +12,14 @@ data = {
     "monitoringData" : {
         "metricName" : "cpu_utilization",
         "metricValue" : "0.453",
-        "aggregationMethod": "sum" (if the case),
         "resourceID" : "resource1",
-        "timestamp": "2021-05-28T16:25:00"
+        "instanceID": "instance_id",
+        "productID": product_id,
+        "timestamp": "2021-05-28T16:25:00",
+        "aggregationMethod": "sum" (if the case)
     },
     "operatorID" : "id_example",
     "transactionID" : "transaction_id_flow",
-    "networkID" : "network_slice_id",
-    "instanceID": "instance_id",
-    "productID": product_id
+    "networkID" : "network_slice_id"
 }
 ```
