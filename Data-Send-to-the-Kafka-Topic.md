@@ -14,7 +14,7 @@ data = {
         "metricValue" : "0.453",
         "resourceID" : "resource1",
         "instanceID": "instance_id",
-        "productID": product_id,
+        "productID": "product_id",
         "timestamp": "2021-05-28T16:25:00",
         "aggregationMethod": "sum" (if the case)
     },
