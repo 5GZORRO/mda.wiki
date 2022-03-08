@@ -8,3 +8,5 @@ Welcome to the 5GZORRO's Monitoring Data Aggregator **wiki**! On this page, you 
   * [Delay Tests](https://github.com/5GZORRO/mda/wiki/Delay-Tests)
   * [Data Injected to the Kafka Topic](https://github.com/5GZORRO/mda/wiki/Data-Send-to-the-Kafka-Topic)
   * [Monitoring Spec](https://github.com/5GZORRO/mda/wiki/Monitoring-Spec-Example)
+* Latest version
+  * [Deploy MDA per Operator](https://github.com/5GZORRO/mda/wiki/Deploy-MDA-per-Operator)
