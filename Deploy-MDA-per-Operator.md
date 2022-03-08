@@ -1,5 +1,5 @@
 ## Usage
-This command allows deploying and deleting MDA´s components in a specific domain.
+This command allows deploying and deleting MDA components in a specific domain.
 
 ```
 $ kubernetes/manage [command] [flags]
@@ -9,7 +9,7 @@ $ kubernetes/manage [command] [flags]
 
 **Option**|**Description**
 :----|:----
-apply|Deploy MDA´s components by specific configuration
+apply|Deploy MDA components by specific configuration
 delete|Delete resources in a specific domain
 
 ### Apply
