@@ -36,14 +36,20 @@ The following model exemplifies a configuration intended to be created by Vertic
 transaction_id | String |  Unique Business Flow UID which represents the transaction in hand.
 instance_id | String |  Instance ID.
 product_id | String |  Product ID.
-topic | String | Kafka topic name where to report and push the encrypted hashed data.
-monitoring_endpoint | String | (per resource) URL for whom we are fetching the metric values.
+tenant_id | String |  Tenant ID.
 resource_id | String | Unique ID of resource for which we are collecting monitoring data.
 network_slice_id | String | ID of the network slice.
 parent_id | String | ID of the parent entity (e.g., NS ID of the VNF, Slice ID of the NS).
+topic | String | Kafka topic name where to report and push the encrypted hashed data.
+monitoring_endpoint | String | (per resource) URL for whom we are fetching the metric values.
+data_source_type | String |  Type of data source.
+timestamp_start | Datetime | The time at which the configuration starts.
+timestamp_end | Datetime | The time when the configuration is finished.
 metric_name | String | Name of metric being monitored.
-metric_value | String | Value of metric being monitored.
-timestamp | Datetime | The time at which the metric was measured.
+metric_type | String | Type of metric being monitored.
+step| String | Metric reading interval.
+aggregation_method| String | Type of aggregation method.
+step_aggregation| String | Metric readings aggregation interval.
 
 The resourceID represents the resource for which we are collecting monitoring data. If the resource used to be part of one SLA and is now part of another SLA, it may make sense to use a distinct resourceID for the different epochs, so that data from one epoch is not used to influence decisions in another epoch.
 The referenceID might be the SLA identifier to which this resource is dedicated and is used to look up all relevant monitoring data for that reference.
