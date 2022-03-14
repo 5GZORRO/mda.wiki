@@ -2,8 +2,8 @@ The following items are pushed to a certain Kafka topic, received from the monit
 
 | Input Parameters | Description |
 | --- | --: | 
-| Raw Data | JSON structure containing the raw monitoring data, the operatorID(tenantID), the transactionID(businessID) and the network ID |
-| Data Hash | Encrypted Hash of provided monitoring data using a private key | 
+| Raw Data | JSON structure containing the raw monitoring data, the operatorID(tenantID), the transactionID(businessID) and the network ID. |
+| Data Hash | Encrypted Hash of provided monitoring data using a key of the Resource Consumer. | 
 
 Raw Data Example:
 
