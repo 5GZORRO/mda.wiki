@@ -2,7 +2,7 @@ The following items are pushed to a certain Kafka topic, received from the monit
 
 | Input Parameters | Description |
 | --- | --: | 
-| Raw Data | JSON structure containing the raw monitoring data, the operatorID, the businessID and the network ID |
+| Raw Data | JSON structure containing the raw monitoring data, the operatorID(tenantID), the transactionID(businessID) and the network ID |
 | Data Hash | Encrypted Hash of provided monitoring data using a private key | 
 
 Raw Data Example:
@@ -16,7 +16,7 @@ data = {
         "instanceID": "instance_id",
         "productID": "product_id",
         "timestamp": "2021-05-28T16:25:00",
-        "aggregationMethod": "sum" (if the case)
+        "aggregationMethod": "AVG"
     },
     "operatorID" : "id_example",
     "transactionID" : "transaction_id_flow",
