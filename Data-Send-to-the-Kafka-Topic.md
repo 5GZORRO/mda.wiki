@@ -8,18 +8,18 @@ The following items are pushed to a certain Kafka topic, received from the monit
 Raw Data Example:
 
 ```
-data = {
-    "monitoringData" : {
-        "metricName" : "cpu_utilization",
-        "metricValue" : "0.453",
-        "resourceID" : "resource1",
-        "instanceID": "instance_id",
-        "productID": "product_id",
-        "timestamp": "2021-05-28T16:25:00",
-        "aggregationMethod": "AVG"
-    },
-    "operatorID" : "id_example",
-    "transactionID" : "transaction_id_flow",
-    "networkID" : "network_slice_id"
+{
+  "operatorID": "domain-operator-a",
+  "transactionID": "ab51f3e1-7b61-4f9d-85a4-9e9f366b593b",
+  "networkID": "15cce067-4818-4afc-b0f8-0e4a1babf753",
+  "monitoringData": {
+    "metricName": "osm_requests",
+    "metricValue": 0.34,
+    "resourceID": "10",
+    "instanceID": "15cce067-4818-4afc-b0f8-0e4a1babf753",
+    "productID": "10",
+    "timestamp": "2022-03-14 14:32:00",
+    "aggregationMethod": "AVG"
+  }
 }
 ```
