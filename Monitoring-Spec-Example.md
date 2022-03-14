@@ -2,43 +2,29 @@ The following model exemplifies a configuration intended to be created by Vertic
 
 ```
 {
-    "transaction_id": "business_id",
-    "instance_id": "instance id",
-    "product_id": "product id",
-    "topic": "topic_test",
-    "monitoring_endpoint": "base_url",
-    "data_source_type": "OSM",
-    "tenant_id": "operator_id",
+    "transaction_id": "ab51f3e1-7b61-4f9d-85a4-9e9f366b593b",
+    "instance_id": "15cce067-4818-4afc-b0f8-0e4a1babf753",
+    "product_id": "10",
+    "tenant_id": "domain-operator-a",
     "context_ids": [
         {
-            "resource_id": "resource_id",
-            "network_slice_id: "slice_id",
-            "parent_id": "parent_resource_id"
+            "resource_id": "10",
+            "network_slice_id": "15cce067-4818-4afc-b0f8-0e4a1babf753",
+            "parent_id": "10"
         }
-    ]
-    "timestamp_start": "2021-04-06T17:36:00",
-    "timestamp_end": "2021-05-28T16:27:00",
+    ],
+    "topic": "operator-a-in-0",
+    "monitoring_endpoint": "http://172.31.8.183:4500/osm/api/v1/query",
+    "data_source_type": "OSM",
+    "timestamp_start": "2022-03-14T14:30:00",
+    "timestamp_end": "2022-05-14T14:30:00",
     "metrics": [
         {
-            "metric_name": "cpu_utilization",
-            "metric_type": "float",
-            "aggregation_method": null,
-            "step": "30s",
-            "step_aggregation": null
-        },
-        {
-            "metric_name": "disk_usage",
-            "metric_type": "float",
-            "aggregation_method": null,
-            "step": "2m",
-            "step_aggregation": null
-        },
-        {
-            "metric_name": "ram_utilization",
-            "metric_type": "float",
-            "aggregation_method": "sum",
-            "step": "2m",
-            "step_aggregation": "5m"
+            "metric_name": "osm_requests",
+            "metric_type": "numerical",
+            "step": "1m",
+            "aggregation_method": "AVG",
+            "step_aggregation": "2m"
         }
     ]
 }
